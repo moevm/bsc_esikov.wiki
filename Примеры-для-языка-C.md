@@ -2,7 +2,9 @@
 
 ## Contents
 
-## Директива #include
+1. [Директива #include](#directives)
+
+## Директива #include <a name = "directives">
 
 Все директивы `#include` полностью игнорируются в ходе работы.
 
